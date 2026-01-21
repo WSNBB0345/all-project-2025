@@ -1,0 +1,16 @@
+{
+  "dataset_root": "C:/Users/Justo/Desktop/人工智能/tc_handwriting_project/data/cleaned_data_imgfolder",
+  "img_size": 50,
+  "batch_size": 256,
+  "epochs": 40,
+  "lr": 1e-3,
+  "weight_decay": 0.0,
+  "val_ratio": 0.2,
+  "num_workers": 8,
+  "seed": 42,
+  "model_dir": "models",
+  "log_csv": "logs/train_log.csv",
+  "device": "cuda",
+  "out_dir": "outputs",
+  "resume_ckpt": "models/best.pt"
+}

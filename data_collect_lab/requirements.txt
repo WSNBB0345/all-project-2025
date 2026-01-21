@@ -1,0 +1,10 @@
+scrapy==2.11.1
+itemadapter>=0.8.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.1
+python-dateutil>=2.9.0.post0
+sqlite-utils>=3.36
+
+# 可选数据库驱动（根据需要安装）
+# pymysql>=1.1.0          # MySQL支持
+# psycopg2-binary>=2.9.7  # PostgreSQL支持

@@ -1,0 +1,5 @@
+cnn_cifar10_viz_ready/data/cifar-10-python.tar.gz filter=lfs diff=lfs merge=lfs -text
+financial_risk_project/data/raw/train.csv filter=lfs diff=lfs merge=lfs -text
+mock/orders.bson filter=lfs diff=lfs merge=lfs -text
+人工智能/tc_handwriting_project/models/*.pt filter=lfs diff=lfs merge=lfs -text
+code/data/cifar-10-python.tar.gz filter=lfs diff=lfs merge=lfs -text

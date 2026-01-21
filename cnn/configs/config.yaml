@@ -1,0 +1,21 @@
+# 训练/数据参数
+dataset_name: "lansinuote/ChnSentiCorp"   # 可改为 "seamew/ChnSentiCorp"
+seed: 42
+vocab_size: 30000
+max_len: 128
+batch_size: 64
+epochs: 50
+patience: 20
+
+# 模型参数（TextCNN）
+emb_dim: 128
+filters: 128
+kernel_sizes: [3, 4, 5]
+dropout: 0.5
+dense_units: 128
+lr: 0.001
+
+# 路径
+output_dir: "outputs"
+save_best_name: "textcnn_best.keras"
+savedmodel_dir: "textvec_savedmodel"
